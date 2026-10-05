@@ -1,0 +1,40 @@
+.nav-link {
+  color: #000 !important;
+}
+
+.nav-link.active {
+  font-weight: 600;
+}
+
+/* avatar button */
+.avatar-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: none;
+  background: #0f172a;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* dropdown items */
+.dropdown-menu .dropdown-item {
+  color: #0f172a;
+}
+
+.dropdown-menu .dropdown-item:hover {
+  background: #f1f5f9;
+}
+
+/* NavLink adds "active" to the current page, and Bootstrap would turn that item blue.
+   On Home, both Feedback and Destinations would look selected, so keep it neutral. */
+.dropdown-menu .dropdown-item.active,
+.dropdown-menu .dropdown-item:active {
+  background: #f1f5f9;
+  color: #0f172a;
+}
